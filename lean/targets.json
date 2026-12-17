@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-030434-C9D2-FactorialDivisibilityExcessHasSummatoryAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d416a32060937cc17dbddc08419ca268c1e22bf22a1209384dd81630ac0dc828",
+      "source": {
+        "revision": "45a7b8a6e734e9a542321d74bd6bc5c148c87f73",
+        "path": "README.md",
+        "sha256": "69542354d167f8c32e7889768c3f35724004e1e42a3bfd6adf9459139fea5ba1",
+        "authors": [
+          "Paul Erdős",
+          "Ronald Graham"
+        ],
+        "locator": "Erdős Problems index 400, first question, asking for some constant. See Erdős and Graham (1980), printed page 77, PDF page 73, the summatory question after the pointwise logarithmic bound.",
+        "prior_credit": "Erdős and Graham posed the summatory question. T. F. Bloom’s index gives the existential formulation, and Formal Conjectures records its Lean statement. Eric Li gives a positive lower bound and an upper bound for the normalized sum."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $k\\ge 2$, does there exist a real constant $c_k>0$ such that, as the positive integer $x$ tends to infinity,\n$$\\sum_{n=1}^{x} g_k(n) \\sim c_k x\\log x\\,?$$",
+          "title": "The summatory asymptotic for factorial divisibility excess in Erdős Problem 400",
+          "value": "This asks whether the cumulative excess has a positive leading coefficient at the scale of the cutoff times its logarithm, for every fixed number of factorials."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $k\\ge 2$，是否存在实常数 $c_k>0$，使得当正整数 $x$ 趋于无穷时，\n$$\\sum_{n=1}^{x} g_k(n) \\sim c_k x\\log x\\,?$$",
+          "title": "Erdős 第 400 题第一问的阶乘整除超额求和渐近式",
+          "value": "本题询问每个固定阶乘因子个数下，累计超额在截点乘以其对数的尺度上是否存在正的首项系数。"
+        }
+      }
+    }
+  }
 }
